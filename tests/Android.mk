@@ -9,8 +9,8 @@ LOCAL_SDK_VERSION := 16
 # Include all test java files.
 LOCAL_SRC_FILES := $(call all-java-files-under, src)
 
-LOCAL_PACKAGE_NAME := SnapTests
+LOCAL_PACKAGE_NAME := ObscuraTests
 
-LOCAL_INSTRUMENTATION_FOR := Snap
+LOCAL_INSTRUMENTATION_FOR := Obscura
 
 include $(BUILD_PACKAGE)

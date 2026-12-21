@@ -36,12 +36,12 @@ LOCAL_STATIC_JAVA_AAR_LIBRARIES += \
 
 LOCAL_JAVA_LIBRARIES := org.lineageos.platform.internal
 
-LOCAL_PACKAGE_NAME := Snap
+LOCAL_PACKAGE_NAME := Obscura
 LOCAL_PRIVILEGED_MODULE := true
 LOCAL_PRIVATE_PLATFORM_APIS := true
 LOCAL_CERTIFICATE := platform
 
-LOCAL_AAPT_FLAGS += --rename-manifest-package org.lineageos.snap
+LOCAL_AAPT_FLAGS += --rename-manifest-package id.my.atigaos.obscura
 
 #LOCAL_SDK_VERSION := current
 LOCAL_RENDERSCRIPT_TARGET_API := 23
@@ -62,12 +62,12 @@ else
   LOCAL_REQUIRED_MODULES := libjni_snapmosaic libjni_snaptinyplanet libjni_snapimageutil
 endif
 
-LOCAL_REQUIRED_MODULES += privapp_whitelist_org.lineageos.snap.xml
+LOCAL_REQUIRED_MODULES += privapp_whitelist_id.my.atigaos.obscura.xml
 
 include $(BUILD_PACKAGE)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := privapp_whitelist_org.lineageos.snap.xml
+LOCAL_MODULE := privapp_whitelist_id.my.atigaos.obscura.xml
 LOCAL_MODULE_CLASS := ETC
 LOCAL_MODULE_TAGS := optional
 LOCAL_MODULE_PATH := $(TARGET_OUT_PRODUCT_ETC)/permissions

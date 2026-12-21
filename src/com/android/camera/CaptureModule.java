@@ -1596,7 +1596,7 @@ public class CaptureModule implements CameraModule, PhotoController,
                             );
                             AlertDialog dialog = new AlertDialog.Builder(mActivity)
                                     .setTitle("Camera Initialization Failed")
-                                    .setMessage("Closing SnapdragonCamera")
+                                    .setMessage("Closing Obscura")
                                     .setPositiveButton(android.R.string.yes, detachClickListener)
                                     .setCancelable(false)
                                     .setIcon(android.R.drawable.ic_dialog_alert)

@@ -14,7 +14,7 @@
      limitations under the License.
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="app_name">Fotocàmera</string>
+    <string name="app_name">Obscura</string>
     <string name="delete">Iscantzella</string>
     <string name="share">Cumpartzi</string>
     <string name="close">Serra</string>
